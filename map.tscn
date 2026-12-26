@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://djaa1u40l1nlw"]
+
+[sub_resource type="ExternalTexture" id="ExternalTexture_nd2pd"]
+
+[node name="Map" type="Node2D" unique_id=633357010]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2070027707]
+position = Vector2(572.5, 317.5)
+scale = Vector2(4.4570313, 2.4882813)
+texture = SubResource("ExternalTexture_nd2pd")
