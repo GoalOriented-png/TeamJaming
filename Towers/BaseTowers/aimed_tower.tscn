@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b8nvkgits30iv"]
+
+[ext_resource type="PackedScene" uid="uid://nbewgcfcpn08" path="res://Towers/BaseTowers/tower.tscn" id="1_j0ads"]
+[ext_resource type="Script" uid="uid://c0etn8jglr2gv" path="res://Towers/BaseTowers/aimed_tower.gd" id="2_5befa"]
+
+[node name="Tower" unique_id=1854973070 instance=ExtResource("1_j0ads")]
+script = ExtResource("2_5befa")
+
+[node name="ShotOrigin" parent="ShotCenter" parent_id_path=PackedInt32Array(1244256897) index="0" unique_id=997167313]
+position = Vector2(64, 0)

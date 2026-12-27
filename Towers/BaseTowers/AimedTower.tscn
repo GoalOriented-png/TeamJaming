@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://bev6t8f6t4qy"]
-
-[node name="AimedTower" unique_id=1854973070]
-
-[node name="ShotOrigin" parent="ShotCenter" parent_id_path=PackedInt32Array(1244256897) index="0" unique_id=997167313]
-position = Vector2(64, 0)
