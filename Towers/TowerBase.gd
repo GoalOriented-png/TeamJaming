@@ -21,13 +21,12 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if nearby_enemies.size() > 0: # Checks if an enemy is in range
 		var target = get_closest_enemy_in_range(nearby_enemies)
-		enemy_in_range()
-		look_at(target.position) # Face the closest enemy
+		enemy_in_range(target)
 		if readyToFire:
 			auto_fire()
 
 # Base function for when an enemy is in range
-func enemy_in_range():
+func enemy_in_range(target: Node2D) -> void:
 	pass
 
 func _on_enemy_entered(body: Node2D):
