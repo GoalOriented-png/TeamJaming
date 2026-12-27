@@ -4,6 +4,8 @@ extends Node2D
 @export var waitTime: float = 1.0
 @export var attackRange: float = 64
 
+@export var bullet_speed: float = 10
+
 @onready var timer: Timer = $Timer
 
 var isFire: bool
@@ -18,7 +20,7 @@ func _ready() -> void:
 	wait_to_fire()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if nearby_enemies.size() > 0: # Checks if an enemy is in range
 		var target = get_closest_enemy_in_range(nearby_enemies)
 		enemy_in_range(target)
@@ -26,7 +28,7 @@ func _process(delta: float) -> void:
 			auto_fire()
 
 # Base function for when an enemy is in range
-func enemy_in_range(target: Node2D) -> void:
+func enemy_in_range(_target: Node2D) -> void:
 	pass
 
 func _on_enemy_entered(body: Node2D):
@@ -54,7 +56,11 @@ func auto_fire():
 	timer.start(fireTime)
 
 # Basic fire, overridden by child objects
-func fire():
+func fire() -> void:
+	pass
+
+# Creates bullet, overridden by child objects
+func create_bullet() -> void:
 	pass
 
 # Waits until the timer is complete before firing
