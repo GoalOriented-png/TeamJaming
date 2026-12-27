@@ -69,3 +69,7 @@ func _on_timer_timeout() -> void:
 		wait_to_fire()
 	else: # If not in firing state, wait until an enemy is in range before firing
 		readyToFire = true
+		
+
+func _testing_branches() -> void:
+	pass
