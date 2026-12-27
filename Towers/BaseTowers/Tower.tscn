@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://nbewgcfcpn08"]
 
-[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://Towers/TowerBase.gd" id="1_rnhqv"]
-[ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_x14sg"]
+[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://Towers/BaseTowers/Tower.gd" id="1_6ux53"]
+[ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_14kam"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_enykx"]
 size = Vector2(128, 128)
@@ -10,17 +10,14 @@ size = Vector2(128, 128)
 radius = 300.0
 
 [node name="Tower" type="Node2D" unique_id=1854973070]
-script = ExtResource("1_rnhqv")
-attackRange = 300.0
+script = ExtResource("1_6ux53")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=693815983]
-texture = ExtResource("2_x14sg")
+texture = ExtResource("2_14kam")
 
 [node name="ShotCenter" type="Node2D" parent="." unique_id=1244256897]
 
 [node name="ShotOrigin" type="Marker2D" parent="ShotCenter" unique_id=997167313]
-position = Vector2(64, 0)
-gizmo_extents = 0.0
 
 [node name="Timer" type="Timer" parent="." unique_id=336946656]
 

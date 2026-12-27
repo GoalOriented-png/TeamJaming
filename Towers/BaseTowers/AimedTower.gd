@@ -1,4 +1,4 @@
-extends "res://Towers/TowerBase.gd"
+extends "res://Towers/BaseTowers/Tower.gd"
 
 var direction: Vector2
 

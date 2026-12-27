@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://8hxa5r1bowhj"]
+
+[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://Towers/BaseTowers/Tower.gd" id="1_vo4p5"]
+
+[node name="Tower" unique_id=1854973070]
+script = ExtResource("1_vo4p5")
+fireTime = 1.0
+waitTime = 1.0
+attackRange = 300.0
