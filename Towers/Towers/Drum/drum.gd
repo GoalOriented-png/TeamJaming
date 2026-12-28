@@ -3,4 +3,4 @@ extends "res://Towers/BaseTowers/Tower.gd"
 # Damages all enemies in range
 func fire() -> void:
 	for enemy in nearby_enemies:
-		enemy.take_damage(2)
+		enemy.take_damage(1)
