@@ -1,12 +1,10 @@
 extends Node2D
 
-@export var fireTime: float = 1.0
-@export var waitTime: float = 1.0
-@export var attackRange: float = 64
-
-@export var bullet_speed: float = 10
-
-@onready var timer: Timer = $Timer
+@export_range(0, 100) var base_fire_time: float
+@export_range(0, 100) var base_wait_time: float
+@export_range(0, 10000) var attack_range: float
+@export_range(0, 1000) var base_attack_power: int
+@export_range(0, 1000) var bullet_speed: float
 
 var isFire: bool
 var readyToFire: bool
@@ -53,7 +51,7 @@ func get_closest_enemy_in_range(enemies) -> Node2D:
 # Fires a shot in the direction its facing
 func auto_fire():
 	isFire = true
-	timer.start(fireTime)
+	$timer.start(base_fire_time)
 
 # Basic fire, overridden by child objects
 func fire() -> void:
@@ -66,7 +64,7 @@ func create_bullet() -> void:
 # Waits until the timer is complete before firing
 func wait_to_fire():
 	isFire = false
-	timer.start(waitTime)
+	$timer.start(base_wait_time)
 
 # When the timer runs out
 func _on_timer_timeout() -> void:
