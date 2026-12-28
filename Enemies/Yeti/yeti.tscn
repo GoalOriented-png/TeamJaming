@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://tw03r511vpl4"]
+
+[ext_resource type="PackedScene" uid="uid://b7qachns4ndj" path="res://Enemies/BaseEnemies/BaseEnemy.tscn" id="1_1i1jf"]
+
+[node name="Yeti" unique_id=2107835489 instance=ExtResource("1_1i1jf")]
+base_max_health = 20
+base_move_speed = 5.0
