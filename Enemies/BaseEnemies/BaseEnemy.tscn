@@ -17,3 +17,7 @@ texture = ExtResource("2_yehol")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=2123159801]
 shape = SubResource("CircleShape2D_4j64b")
+
+[node name="Slow Timer" type="Timer" parent="." unique_id=247340367]
+
+[connection signal="timeout" from="Slow Timer" to="." method="_on_slow_timer_timeout"]
