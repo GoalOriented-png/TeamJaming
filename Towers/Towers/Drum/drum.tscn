@@ -5,3 +5,8 @@
 
 [node name="Drum" unique_id=1854973070 instance=ExtResource("1_ik0ak")]
 script = ExtResource("2_mnnif")
+fireTime = 1.0
+waitTime = 1.0
+attackRange = 64.0
+base_damage = 0
+bullet_speed = 10.0

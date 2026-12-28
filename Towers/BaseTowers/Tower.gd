@@ -53,6 +53,9 @@ func auto_fire():
 	isFire = true
 	$timer.start(base_fire_time)
 
+func calc_attack_power() -> int:
+	return base_attack_power
+
 # Basic fire, overridden by child objects
 func fire() -> void:
 	pass
