@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://caq4otck1vf4v"]
+
+[ext_resource type="PackedScene" uid="uid://nbewgcfcpn08" path="res://Towers/BaseTowers/Tower.tscn" id="1_6pbmn"]
+[ext_resource type="Script" uid="uid://cbaewvejgi6wr" path="res://Towers/Towers/Snow Globe/snow_globe.gd" id="2_xboc1"]
+
+[node name="Snow Globe" unique_id=1854973070 instance=ExtResource("1_6pbmn")]
+script = ExtResource("2_xboc1")
