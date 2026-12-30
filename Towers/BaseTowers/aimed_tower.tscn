@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b8nvkgits30iv"]
 
-[ext_resource type="PackedScene" uid="uid://nbewgcfcpn08" path="res://Towers/BaseTowers/tower.tscn" id="1_j0ads"]
+[ext_resource type="PackedScene" uid="uid://nbewgcfcpn08" path="res://Towers/BaseTowers/Tower.tscn" id="1_j0ads"]
 [ext_resource type="Script" uid="uid://c0etn8jglr2gv" path="res://Towers/BaseTowers/aimed_tower.gd" id="2_5befa"]
 
 [node name="Aimed Tower" unique_id=1854973070 instance=ExtResource("1_j0ads")]

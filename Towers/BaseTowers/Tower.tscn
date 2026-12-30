@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://nbewgcfcpn08"]
 
-[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://Towers/BaseTowers/Tower.gd" id="1_6ux53"]
+[ext_resource type="Script" uid="uid://cddeglmvon4pi" path="res://Towers/BaseTowers/tower.gd" id="1_6ux53"]
 [ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_14kam"]
+[ext_resource type="Script" uid="uid://c3ow411lp0qjh" path="res://Towers/BaseTowers/range_visual.gd" id="3_14kam"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_enykx"]
 size = Vector2(128, 128)
@@ -11,6 +12,7 @@ radius = 300.0
 
 [node name="Tower" type="Node2D" unique_id=1854973070]
 script = ExtResource("1_6ux53")
+attack_range = 300.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=693815983]
 texture = ExtResource("2_14kam")
@@ -27,8 +29,10 @@ texture = ExtResource("2_14kam")
 shape = SubResource("RectangleShape2D_enykx")
 
 [node name="RangeVisual" type="Node2D" parent="." unique_id=642466335]
+script = ExtResource("3_14kam")
 
 [node name="DetectionArea" type="Area2D" parent="." unique_id=731440359]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DetectionArea" unique_id=808282578]
 shape = SubResource("CircleShape2D_jhpmi")

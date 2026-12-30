@@ -1,3 +1,4 @@
+@tool
 extends "res://Towers/BaseTowers/aimed_tower.gd"
 
 @export var projectile_scene: PackedScene

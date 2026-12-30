@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bgx64hgo6qt84"]
+
+[ext_resource type="PackedScene" uid="uid://b8nvkgits30iv" path="res://Towers/BaseTowers/aimed_tower.tscn" id="1_eunyk"]
+[ext_resource type="Script" uid="uid://x0ex33ktli37" path="res://Towers/Towers/Furby/furby.gd" id="2_puro3"]
+
+[node name="Furby" unique_id=1854973070 instance=ExtResource("1_eunyk")]
+script = ExtResource("2_puro3")
+projectile_scene = null
