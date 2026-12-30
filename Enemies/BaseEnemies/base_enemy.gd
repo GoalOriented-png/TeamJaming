@@ -1,5 +1,7 @@
 extends Node2D
 
+class_name Enemy
+
 @export_range(1, 1000) var base_max_health: int = 3
 var current_health: int
 var max_health: int # Affected by wave modifier
