@@ -13,7 +13,7 @@ extends Node2D
 var isFire: bool
 var readyToFire: bool
 
-var nearby_enemies: Array[Node2D] = []
+var nearby_enemies: Array[Enemy]
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -43,12 +43,12 @@ func enemy_in_range(_target: Node2D) -> void:
 	pass
 
 func _on_enemy_entered(body: Node2D):
-	if body.is_in_group("Enemy"):
+	if body is Enemy:
 		nearby_enemies.append(body)
 	
 func _on_enemy_exited(body: Node2D):
-	if body.is_in_group("Enemy"):
-		nearby_enemies.append(body)
+	if body is Enemy:
+		nearby_enemies.erase(body)
 	
 # Return the closest enemy in the list of enemies in range
 func get_closest_enemy_in_range(enemies) -> Node2D:

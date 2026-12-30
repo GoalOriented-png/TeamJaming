@@ -6,7 +6,7 @@ var damage: int = 1
 
 var hit_list: Array[Enemy]
 
-func _init(_speed: float, _direction: Vector2, _damage: int):
+func _init(_speed: float = 1, _direction: Vector2 = Vector2.RIGHT, _damage: int = 1):
 	speed = _speed
 	direction = _direction
 	damage = _damage
