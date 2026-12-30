@@ -3,11 +3,13 @@ extends "res://Towers/BaseTowers/projectile.gd"
 @export_range(1, 100) var explosion_radius: float
 
 # Explodes, damaging nearby enemies
-func on_hit():
+func on_hit(_enemy: Enemy):
+	damage_enemies(get_enemies_in_range())
+	queue_free()
 	pass
 
-func get_enemies_in_range() -> Array[Node2D]:
-	var enemies: Array[Node2D]
+func get_enemies_in_range() -> Array[Enemy]:
+	var enemies: Array[Enemy]
 	var circle = CircleShape2D.new()
 	circle.radius = explosion_radius
 	
@@ -24,6 +26,6 @@ func get_enemies_in_range() -> Array[Node2D]:
 	
 	return enemies
 
-func damage_enemies(enemies: Array[Node2D]) -> void:
+func damage_enemies(enemies: Array[Enemy]) -> void:
 	for enemy in enemies:
 		enemy.take_damage(damage)
