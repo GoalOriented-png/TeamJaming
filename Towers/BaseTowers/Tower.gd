@@ -1,8 +1,12 @@
+@tool
 extends Node2D
 
 @export_range(0, 100) var base_fire_time: float
 @export_range(0, 100) var base_wait_time: float
-@export_range(0, 10000) var attack_range: float
+@export_range(0, 1000, 5) var attack_range: float:
+	set(value):
+		attack_range = value
+		update_range()
 @export_range(0, 1000) var base_attack_power: int
 @export_range(0, 1000) var bullet_speed: float
 
@@ -24,6 +28,15 @@ func _process(_delta: float) -> void:
 		enemy_in_range(target)
 		if readyToFire:
 			auto_fire()
+
+func update_range():
+	$RangeVisual.queue_redraw()
+	
+func show_range():
+	$RangeVisual.show()
+	
+func hide_range():
+	$RangeVisual.hide()
 
 # Base function for when an enemy is in range
 func enemy_in_range(_target: Node2D) -> void:
