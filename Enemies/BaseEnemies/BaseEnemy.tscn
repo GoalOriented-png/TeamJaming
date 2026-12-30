@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b7qachns4ndj"]
+
+[ext_resource type="Script" uid="uid://ci7v46gkdkpg6" path="res://Enemies/BaseEnemies/base_enemy.gd" id="1_ir6h1"]
+[ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_yehol"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4j64b"]
+radius = 64.0
+
+[node name="BaseEnemy" type="Node2D" unique_id=2107835489]
+script = ExtResource("1_ir6h1")
+base_max_health = 1
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=791098748]
+texture = ExtResource("2_yehol")
+
+[node name="BodyArea" type="Area2D" parent="." unique_id=1775103123]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BodyArea" unique_id=2123159801]
+shape = SubResource("CircleShape2D_4j64b")
+
+[node name="Slow Timer" type="Timer" parent="." unique_id=247340367]
+
+[connection signal="timeout" from="Slow Timer" to="." method="_on_slow_timer_timeout"]
