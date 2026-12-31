@@ -1,4 +1,3 @@
-@tool
 extends "res://assets/Towers/BaseTowers/tower.gd"
 
 @export_range(0, 1) var slow_strength : float

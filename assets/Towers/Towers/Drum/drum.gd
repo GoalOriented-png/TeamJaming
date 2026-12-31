@@ -1,4 +1,3 @@
-@tool
 extends "res://assets/Towers/BaseTowers/Tower.gd"
 
 # Damages all enemies in range

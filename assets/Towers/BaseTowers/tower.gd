@@ -1,4 +1,3 @@
-@tool
 extends Node2D
 
 @export_range(0, 100) var base_fire_time: float

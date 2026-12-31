@@ -1,4 +1,3 @@
-@tool
 extends "res://assets/Towers/BaseTowers/tower.gd"
 
 func enemy_in_range(_target: Node2D):
