@@ -1,8 +1,13 @@
 [gd_scene format=3 uid="uid://nbewgcfcpn08"]
 
+<<<<<<<< HEAD:Towers/BaseTowers/Tower.tscn
 [ext_resource type="Script" uid="uid://cddeglmvon4pi" path="res://Towers/BaseTowers/tower.gd" id="1_6ux53"]
 [ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_14kam"]
 [ext_resource type="Script" uid="uid://c3ow411lp0qjh" path="res://Towers/BaseTowers/range_visual.gd" id="3_14kam"]
+========
+[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://assets/Towers/TowerBase.gd" id="1_rnhqv"]
+[ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_x14sg"]
+>>>>>>>> saved_branch:assets/Towers/TowerBase.tscn
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_enykx"]
 size = Vector2(128, 128)

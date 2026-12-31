@@ -1,0 +1,378 @@
+[gd_scene format=3 uid="uid://dfho6yr8lshh3"]
+
+[ext_resource type="FontFile" uid="uid://d2bvnskyy3k78" path="res://assets/fonts/Daydream DEMO.otf" id="1_sitk4"]
+[ext_resource type="FontFile" uid="uid://qixr81diwath" path="res://assets/fonts/alagard.ttf" id="2_7xls4"]
+[ext_resource type="FontFile" uid="uid://dwj5a0ehgvd31" path="res://assets/fonts/GrapeSoda.ttf" id="3_8m5hm"]
+[ext_resource type="FontFile" uid="uid://s77y8li4ddub" path="res://assets/fonts/KiwiSoda.ttf" id="4_4158m"]
+[ext_resource type="FontFile" uid="uid://b6sg7e0spi27e" path="res://assets/fonts/Minecraft.ttf" id="5_tny7d"]
+[ext_resource type="Texture2D" uid="uid://ddw7inblh3pc6" path="res://assets/SVGs/AudioIcon.svg" id="6_8m5hm"]
+[ext_resource type="Texture2D" uid="uid://sae874ua3tp2" path="res://assets/SVGs/settingsIcon.svg" id="7_4158m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_16thu"]
+bg_color = Color(0.15625, 0.15625, 0.15625, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+corner_detail = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vq1b"]
+bg_color = Color(0.32090673, 0.6, 0.56408155, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7yym"]
+bg_color = Color(0.56078434, 0.34509805, 0.101960786, 1)
+border_width_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4o2o"]
+bg_color = Color(0.19562331, 0.6, 0.22670071, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_igmlh"]
+bg_color = Color(0.81900644, 0.19900739, 0.84765625, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sfdiw"]
+bg_color = Color(0.84765625, 0.3239907, 0.82948333, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0pqb6"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_og6x2"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rlrsp"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u35xs"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qqtg4"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6i1vs"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vy087"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pketd"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kx34g"]
+bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
+
+[node name="MainUI" type="Control" unique_id=237580475]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1084880625]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+theme_override_styles/panel = SubResource("StyleBoxFlat_16thu")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1523048294]
+layout_mode = 2
+
+[node name="NonPlayerUI" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=171385836]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+
+[node name="PlayerView" type="HBoxContainer" parent="PanelContainer/VBoxContainer/NonPlayerUI" unique_id=1140553372]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 4.35
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/PlayerView" unique_id=900854175]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_1vq1b")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/PlayerView/Panel" unique_id=1206192331]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -627.0
+offset_top = -27.0
+offset_right = 627.0
+offset_bottom = 27.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+theme_override_fonts/font = ExtResource("1_sitk4")
+theme_override_font_sizes/font_size = 39
+text = "Main view is this; enemies walking and whatnot will be visible here"
+autowrap_mode = 1
+
+[node name="ShopUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/NonPlayerUI" unique_id=651526007]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 17
+
+[node name="FreeTowers" type="HBoxContainer" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI" unique_id=69167291]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/FreeTowers" unique_id=1035160455]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/FreeTowers/Panel" unique_id=2139970764]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_7xls4")
+theme_override_font_sizes/font_size = 36
+text = "These"
+
+[node name="Panel2" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/FreeTowers" unique_id=553369366]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/FreeTowers/Panel2" unique_id=1436662432]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_8m5hm")
+theme_override_font_sizes/font_size = 36
+text = "will"
+
+[node name="Lvl1Towers" type="HBoxContainer" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI" unique_id=1485536338]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl1Towers" unique_id=1985216044]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl1Towers/Panel" unique_id=2101002777]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_4158m")
+theme_override_font_sizes/font_size = 36
+text = "be"
+
+[node name="Panel2" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl1Towers" unique_id=1677158895]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl1Towers/Panel2" unique_id=96902033]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_tny7d")
+theme_override_font_sizes/font_size = 36
+text = "the"
+
+[node name="Lvl2Towers" type="HBoxContainer" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI" unique_id=292841819]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl2Towers" unique_id=728883778]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl2Towers/Panel" unique_id=1435889099]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_tny7d")
+theme_override_font_sizes/font_size = 36
+text = "item"
+
+[node name="Panel2" type="Panel" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl2Towers" unique_id=2093528912]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/ShopUI/Lvl2Towers/Panel2" unique_id=1321531810]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_7xls4")
+theme_override_font_sizes/font_size = 36
+text = "slots"
+
+[node name="PlayerTowersUI" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=56965426]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="InfoUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1914936400]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 3.4
+
+[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=341335502]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel" unique_id=716954667]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_7xls4")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Wave 3/15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel2" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=764047054]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel2" unique_id=648060088]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_8m5hm")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Level 6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel3" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=1359470698]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel3" unique_id=1284179477]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_4158m")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Warning: Big Wave coming in!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1328165259]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MenuButton" type="MenuButton" parent="PanelContainer/VBoxContainer/PlayerTowersUI/AudioUI" unique_id=2090515398]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_igmlh")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_sfdiw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0pqb6")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_og6x2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rlrsp")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_u35xs")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qqtg4")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_6i1vs")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vy087")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_pketd")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kx34g")
+icon = ExtResource("6_8m5hm")
+icon_alignment = 1
+
+[node name="MenuUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=111903139]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MenuButton" type="MenuButton" parent="PanelContainer/VBoxContainer/PlayerTowersUI/MenuUI" unique_id=1794801025]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_igmlh")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_sfdiw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0pqb6")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_og6x2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rlrsp")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_u35xs")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qqtg4")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_6i1vs")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_vy087")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_pketd")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kx34g")
+icon = ExtResource("7_4158m")
+icon_alignment = 1
+expand_icon = true

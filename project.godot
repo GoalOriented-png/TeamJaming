@@ -17,12 +17,19 @@ config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=1920
+window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[dotnet]
+
+project/assembly_name="Saving Christmas"
 
 [gui]
 
 common/auto_focus_strategy=1
+fonts/compatibility/msdf_legacy_scaling=true
 
 [input_devices]
 
