@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://nbewgcfcpn08"]
 
-[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://Towers/TowerBase.gd" id="1_rnhqv"]
+[ext_resource type="Script" uid="uid://bxnbahx8thsme" path="res://assets/Towers/TowerBase.gd" id="1_rnhqv"]
 [ext_resource type="Texture2D" uid="uid://m7ri3i30f8bn" path="res://icon.svg" id="2_x14sg"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_3djqx"]
