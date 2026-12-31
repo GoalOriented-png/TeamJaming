@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://bk3t0fkncm41f"]
-
-[ext_resource type="PackedScene" uid="uid://bcfvf1mf0dp1x" path="res://Towers/BaseTowers/projectile.tscn" id="1_03cj5"]
-[ext_resource type="Script" uid="uid://cya38u08sb7tc" path="res://Towers/Towers/ToySoldier/toy_soldier_bullet.gd" id="2_wcrcf"]
-
-[node name="Projectile" unique_id=1731831812 instance=ExtResource("1_03cj5")]
-script = ExtResource("2_wcrcf")

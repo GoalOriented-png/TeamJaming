@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cgjoce7qfwt1u"]
+
+[ext_resource type="PackedScene" uid="uid://bcfvf1mf0dp1x" path="res://assets/Towers/BaseTowers/projectile.tscn" id="1_a4aoq"]
+[ext_resource type="Script" uid="uid://b18t7knfawymi" path="res://assets/Towers/Towers/Furby/furby_bullet.gd" id="2_s6pda"]
+
+[node name="Furby Bullet" unique_id=1731831812 instance=ExtResource("1_a4aoq")]
+script = ExtResource("2_s6pda")
+explosion_radius = 1.0
