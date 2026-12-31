@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://f1y2bru54m38"]
+
+[ext_resource type="PackedScene" uid="uid://b8nvkgits30iv" path="res://assets/Towers/BaseTowers/aimed_tower.tscn" id="1_fa6m0"]
+[ext_resource type="Script" uid="uid://r4hj1bomxikl" path="res://assets/Towers/Towers/ToySoldier/toy_soldier_t_1.gd" id="2_2ro57"]
+[ext_resource type="PackedScene" uid="uid://bcfvf1mf0dp1x" path="res://assets/Towers/BaseTowers/projectile.tscn" id="3_c48m7"]
+
+[node name="Toy Soldier T1" unique_id=1854973070 instance=ExtResource("1_fa6m0")]
+script = ExtResource("2_2ro57")
+projectile_scene = ExtResource("3_c48m7")

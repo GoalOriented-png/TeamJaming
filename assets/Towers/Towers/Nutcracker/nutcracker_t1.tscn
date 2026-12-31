@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bwondokh6igkf"]
+
+[ext_resource type="PackedScene" uid="uid://b8nvkgits30iv" path="res://assets/Towers/BaseTowers/aimed_tower.tscn" id="1_aow3s"]
+[ext_resource type="Script" uid="uid://r4hj1bomxikl" path="res://assets/Towers/Towers/ToySoldier/toy_soldier_t_1.gd" id="2_sneto"]
+[ext_resource type="PackedScene" uid="uid://bcfvf1mf0dp1x" path="res://assets/Towers/BaseTowers/projectile.tscn" id="3_omgpn"]
+
+[node name="Nutcracker T1" unique_id=1854973070 instance=ExtResource("1_aow3s")]
+script = ExtResource("2_sneto")
+projectile_scene = ExtResource("3_omgpn")
+fireTime = 0.1
+waitTime = 3.0
+attackRange = 128.0
+
+[node name="DetectionArea" parent="." index="5" unique_id=731440359]
+collision_layer = 0

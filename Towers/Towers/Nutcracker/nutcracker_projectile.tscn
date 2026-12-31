@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://be11cfk6ekosr"]
-
-[ext_resource type="PackedScene" uid="uid://bcfvf1mf0dp1x" path="res://Towers/BaseTowers/projectile.tscn" id="1_tfhu7"]
-[ext_resource type="Script" uid="uid://c1q2rl617eb1a" path="res://Towers/Towers/Nutcracker/nutcracker_projectile.gd" id="2_52on5"]
-
-[node name="Nutcracker Projectile" unique_id=1731831812 instance=ExtResource("1_tfhu7")]
-script = ExtResource("2_52on5")

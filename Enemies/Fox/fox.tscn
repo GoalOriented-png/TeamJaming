@@ -1,7 +1,0 @@
-[gd_scene format=3 uid="uid://uuawlakrgf5b"]
-
-[ext_resource type="PackedScene" uid="uid://b7qachns4ndj" path="res://Enemies/BaseEnemies/BaseEnemy.tscn" id="1_upg1n"]
-
-[node name="Fox" unique_id=2107835489 instance=ExtResource("1_upg1n")]
-base_max_health = 3
-base_move_speed = 20.0

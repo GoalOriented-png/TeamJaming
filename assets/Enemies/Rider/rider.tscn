@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dhlwmpludx7s2"]
+
+[ext_resource type="PackedScene" uid="uid://b7qachns4ndj" path="res://assets/Enemies/BaseEnemies/BaseEnemy.tscn" id="1_m0cvx"]
+[ext_resource type="Script" uid="uid://c2ft8pi6ua8i4" path="res://assets/Enemies/Rider/rider.gd" id="2_lom0k"]
+[ext_resource type="PackedScene" uid="uid://b4tklkqubjcjq" path="res://assets/Enemies/Penguin/penguin.tscn" id="3_lom0k"]
+
+[node name="Rider" unique_id=2107835489 instance=ExtResource("1_m0cvx")]
+script = ExtResource("2_lom0k")
+penguin_scene = ExtResource("3_lom0k")
+base_max_health = 8
+base_move_speed = 15.0
