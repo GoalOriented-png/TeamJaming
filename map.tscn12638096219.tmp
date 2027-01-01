@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://djaa1u40l1nlw"]
+
+[ext_resource type="Script" uid="uid://dltyw6f5wqcfr" path="res://assets/scripts/wave_manager.gd" id="1_c7s6e"]
+[ext_resource type="Resource" uid="uid://ctbs8mb0h41um" path="res://assets/Levels/Test Level/level_data.tres" id="2_wijl4"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_exu27"]
+size = Vector2(1280, 720)
+
+[sub_resource type="Curve2D" id="Curve2D_e6lj2"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 2, 363, 0, 0, 0, 0, 360, 375, 0, 0, 0, 0, 360, 151, 0, 0, 0, 0, 483, 140, 0, 0, 0, 0, 485, 558, 0, 0, 0, 0, 641, 555, 0, 0, 0, 0, 652, 205, 0, 0, 0, 0, 972, 211, 0, 0, 0, 0, 983, 736)
+}
+point_count = 9
+
+[node name="Level" type="Node2D" unique_id=633357010]
+
+[node name="Map" type="Sprite2D" parent="." unique_id=2070027707]
+texture = SubResource("PlaceholderTexture2D_exu27")
+centered = false
+
+[node name="EnemyPath" type="Path2D" parent="." unique_id=1591345389]
+curve = SubResource("Curve2D_e6lj2")
+
+[node name="GameManager" type="Node" parent="." unique_id=547764249]
+
+[node name="WaveManager" type="Node" parent="." unique_id=2127820112 node_paths=PackedStringArray("enemy_container")]
+script = ExtResource("1_c7s6e")
+level_data = ExtResource("2_wijl4")
+enemy_container = NodePath("../Enemies")
+
+[node name="Towers" type="Node" parent="." unique_id=159819865]
+
+[node name="Enemies" type="Node" parent="." unique_id=848893680]
