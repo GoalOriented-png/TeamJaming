@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://c7ngnxu2s4r2g"]
+
+[ext_resource type="FontFile" uid="uid://d2bvnskyy3k78" path="res://assets/fonts/Daydream DEMO.otf" id="1_eaxnn"]
+
+[node name="PanelContainer2" type="PanelContainer" unique_id=1119783367]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=242467451]
+layout_mode = 2
+
+[node name="ToMakeVertica" type="VBoxContainer" parent="MarginContainer" unique_id=1082879730]
+layout_mode = 2
+
+[node name="Space" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=753444432]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="Text" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=315437199]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/Text" unique_id=1019017378]
+layout_mode = 2
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(0.19880915, 1, 0.3832798, 1)
+theme_override_fonts/font = ExtResource("1_eaxnn")
+theme_override_font_sizes/font_size = 50
+text = "You win!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="MarginContainer/ToMakeVertica/Text" unique_id=1747364821]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_eaxnn")
+theme_override_font_sizes/font_size = 40
+text = "click anywhere to conitnue"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Space2" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=385859247]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.64

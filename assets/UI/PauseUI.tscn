@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://2tj385arivgb"]
+
+[ext_resource type="FontFile" uid="uid://d2bvnskyy3k78" path="res://assets/fonts/Daydream DEMO.otf" id="1_hbo2m"]
+[ext_resource type="Texture2D" uid="uid://cpcug3texeivx" path="res://assets/art/Conitnue_Icon.png" id="2_r43bl"]
+[ext_resource type="Texture2D" uid="uid://ce54kcnk2ydhj" path="res://assets/art/Quit_Icon.png" id="3_te03l"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=1119783367]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=242467451]
+layout_mode = 2
+
+[node name="VerticalMenu" type="VBoxContainer" parent="MarginContainer" unique_id=1805724666]
+layout_mode = 2
+
+[node name="Separator1" type="VSeparator" parent="MarginContainer/VerticalMenu" unique_id=1714222492]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Label" type="Label" parent="MarginContainer/VerticalMenu" unique_id=1374425641]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_hbo2m")
+theme_override_font_sizes/font_size = 70
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="Separator2" type="VSeparator" parent="MarginContainer/VerticalMenu" unique_id=1876108945]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="C&Q_Buttons" type="HBoxContainer" parent="MarginContainer/VerticalMenu" unique_id=367330900]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Separator1" type="VSeparator" parent="MarginContainer/VerticalMenu/C&Q_Buttons" unique_id=1070112633]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Continue" type="Button" parent="MarginContainer/VerticalMenu/C&Q_Buttons" unique_id=279194082]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+icon = ExtResource("2_r43bl")
+
+[node name="Separator2" type="VSeparator" parent="MarginContainer/VerticalMenu/C&Q_Buttons" unique_id=2009336295]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Quit" type="Button" parent="MarginContainer/VerticalMenu/C&Q_Buttons" unique_id=1162595005]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+icon = ExtResource("3_te03l")
+icon_alignment = 1
+
+[node name="Separator3" type="VSeparator" parent="MarginContainer/VerticalMenu/C&Q_Buttons" unique_id=383717647]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.55
+
+[node name="Separator3" type="VSeparator" parent="MarginContainer/VerticalMenu" unique_id=1148841547]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5

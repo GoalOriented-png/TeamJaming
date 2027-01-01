@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bkyrml5rh0yg3"]
+
+[ext_resource type="PackedScene" uid="uid://ci5w185euylog" path="res://assets/art/Sound_Icon.tscn" id="1_v6nmj"]
+
+[node name="Node2D" type="Node2D" unique_id=87598227]
+
+[node name="Sprite2D" parent="." unique_id=1582660840 instance=ExtResource("1_v6nmj")]
+region_rect = Rect2(82, 7, 39, 45)

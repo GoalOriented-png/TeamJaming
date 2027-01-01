@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://d0vmwmd1jrf3"]
 
 [ext_resource type="FontFile" uid="uid://d2bvnskyy3k78" path="res://assets/fonts/Daydream DEMO.otf" id="1_cdeen"]
+[ext_resource type="Texture2D" uid="uid://cwpfk2y0adule" path="res://assets/art/sound_waves.png" id="2_7f0w6"]
+[ext_resource type="Texture2D" uid="uid://4o3hvagt6v46" path="res://assets/art/speaker_icon.png" id="2_aamsq"]
+[ext_resource type="Texture2D" uid="uid://dfgr5yf0l810r" path="res://assets/art/green_sound_waves.png" id="3_2rd1r"]
+[ext_resource type="Texture2D" uid="uid://clqsykwcjy75r" path="res://assets/art/minus_icon.png" id="4_a8rae"]
+[ext_resource type="Texture2D" uid="uid://dl3wyya0ro01o" path="res://assets/art/plus_icon.png" id="5_aamsq"]
 
 [node name="PanelContainer" type="PanelContainer" unique_id=1119783367]
 anchors_preset = 15
@@ -11,13 +16,20 @@ grow_vertical = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=242467451]
 layout_mode = 2
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_bottom = 20
 
 [node name="ToMakeVertica" type="VBoxContainer" parent="MarginContainer" unique_id=1082879730]
 layout_mode = 2
 
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/ToMakeVertica" unique_id=683225984]
+layout_mode = 2
+size_flags_vertical = 3
+
 [node name="Title" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=753444432]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_constants/separation = 32
 
 [node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/Title" unique_id=234764418]
 layout_mode = 2
@@ -29,14 +41,21 @@ text = "Sound Settings"
 horizontal_alignment = 1
 vertical_alignment = 1
 
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ToMakeVertica" unique_id=1986434505]
+layout_mode = 2
+size_flags_vertical = 3
+
 [node name="MasterVol" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=315437199]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_constants/separation = 32
 
 [node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/MasterVol" unique_id=1922806110]
 layout_mode = 2
 size_flags_vertical = 2
+theme_override_fonts/font = ExtResource("1_cdeen")
 text = "Master Volume"
+horizontal_alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ToMakeVertica/MasterVol" unique_id=979370870]
 layout_mode = 2
@@ -46,44 +65,206 @@ size_flags_vertical = 3
 layout_mode = 2
 size_flags_horizontal = 3
 
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=412948385]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_aamsq")
+expand_mode = 1
+
 [node name="TextureProgressBar" type="TextureProgressBar" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=555680804]
 layout_mode = 2
-size_flags_horizontal = 3
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
 max_value = 10.0
+value = 10.0
 rounded = true
+texture_under = ExtResource("2_7f0w6")
+texture_progress = ExtResource("3_2rd1r")
 
-[node name="HSeparator" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=1035997848]
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=924388667]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.2
 
-[node name="Button" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=1448683366]
+[node name="Decrease" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=657080257]
+custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
-size_flags_horizontal = 3
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+icon = ExtResource("4_a8rae")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Increase" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=1448683366]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
+offset_transform_enabled = true
+icon = ExtResource("5_aamsq")
+icon_alignment = 1
+expand_icon = true
 
 [node name="HSeparator3" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol/HBoxContainer" unique_id=516488816]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="SFX" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=2063949134]
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/ToMakeVertica" unique_id=1919988994]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="MasterVol2" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=1859559430]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/MasterVol2" unique_id=1432353555]
+layout_mode = 2
+size_flags_vertical = 2
+theme_override_fonts/font = ExtResource("1_cdeen")
+text = "SFX"
+horizontal_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ToMakeVertica/MasterVol2" unique_id=536622236]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/SFX" unique_id=151930513]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=523852878]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=2140423300]
+custom_minimum_size = Vector2(100, 150)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_aamsq")
+expand_mode = 1
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=1921981849]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
+max_value = 10.0
+value = 10.0
+rounded = true
+texture_under = ExtResource("2_7f0w6")
+texture_progress = ExtResource("3_2rd1r")
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=346812245]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.2
+
+[node name="Decrease" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=1438703610]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+icon = ExtResource("4_a8rae")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Increase" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=106621454]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
+offset_transform_enabled = true
+icon = ExtResource("5_aamsq")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol2/HBoxContainer" unique_id=714337769]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ToMakeVertica" unique_id=1402900526]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="MasterVol3" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=1993471143]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 32
+
+[node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/MasterVol3" unique_id=1422748902]
 layout_mode = 2
 size_flags_vertical = 2
+theme_override_fonts/font = ExtResource("1_cdeen")
+text = "Music"
+horizontal_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/ToMakeVertica/SFX" unique_id=1722021165]
-layout_mode = 2
-size_flags_vertical = 6
-
-[node name="Music" type="VBoxContainer" parent="MarginContainer/ToMakeVertica" unique_id=385859247]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ToMakeVertica/MasterVol3" unique_id=1910457136]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="MarginContainer/ToMakeVertica/Music" unique_id=1598191826]
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=958406495]
 layout_mode = 2
-size_flags_vertical = 2
+size_flags_horizontal = 3
 
-[node name="ProgressBar" type="ProgressBar" parent="MarginContainer/ToMakeVertica/Music" unique_id=1743180669]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=134235832]
+custom_minimum_size = Vector2(100, 150)
 layout_mode = 2
-size_flags_vertical = 6
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_aamsq")
+expand_mode = 1
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=947598415]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
+max_value = 10.0
+value = 10.0
+rounded = true
+texture_under = ExtResource("2_7f0w6")
+texture_progress = ExtResource("3_2rd1r")
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=1317972190]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.2
+
+[node name="Decrease" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=34872917]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+offset_transform_enabled = true
+icon = ExtResource("4_a8rae")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Increase" type="Button" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=6586082]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.3
+offset_transform_enabled = true
+icon = ExtResource("5_aamsq")
+icon_alignment = 1
+expand_icon = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/ToMakeVertica/MasterVol3/HBoxContainer" unique_id=1346087741]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/ToMakeVertica" unique_id=271176369]
+layout_mode = 2
+size_flags_vertical = 3

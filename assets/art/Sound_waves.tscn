@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://b5eydlokh4m76"]
+
+[node name="Sprite2D" unique_id=1582660840]
+region_rect = Rect2(82, 7, 39, 45)
