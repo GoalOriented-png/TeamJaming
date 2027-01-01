@@ -5,8 +5,9 @@
 [ext_resource type="FontFile" uid="uid://dwj5a0ehgvd31" path="res://assets/fonts/GrapeSoda.ttf" id="3_8m5hm"]
 [ext_resource type="FontFile" uid="uid://s77y8li4ddub" path="res://assets/fonts/KiwiSoda.ttf" id="4_4158m"]
 [ext_resource type="FontFile" uid="uid://b6sg7e0spi27e" path="res://assets/fonts/Minecraft.ttf" id="5_tny7d"]
-[ext_resource type="Texture2D" uid="uid://ddw7inblh3pc6" path="res://assets/SVGs/AudioIcon.svg" id="6_8m5hm"]
-[ext_resource type="Texture2D" uid="uid://sae874ua3tp2" path="res://assets/SVGs/settingsIcon.svg" id="7_4158m"]
+[ext_resource type="Texture2D" uid="uid://c8engjgf6wncb" path="res://assets/art/pause_icon.png" id="6_4158m"]
+[ext_resource type="Texture2D" uid="uid://coe1xwt1v2rvi" path="res://assets/art/sound_icon.png" id="7_tny7d"]
+[ext_resource type="Texture2D" uid="uid://cf8dij0yah4yv" path="res://assets/art/fastforward_icon.png" id="8_ft84e"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_16thu"]
 bg_color = Color(0.15625, 0.15625, 0.15625, 1)
@@ -33,39 +34,6 @@ border_width_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4o2o"]
 bg_color = Color(0.19562331, 0.6, 0.22670071, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_igmlh"]
-bg_color = Color(0.81900644, 0.19900739, 0.84765625, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sfdiw"]
-bg_color = Color(0.84765625, 0.3239907, 0.82948333, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0pqb6"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_og6x2"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rlrsp"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u35xs"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qqtg4"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6i1vs"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vy087"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pketd"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kx34g"]
-bg_color = Color(0.84487814, 0.25550005, 0.859375, 1)
 
 [node name="MainUI" type="Control" unique_id=237580475]
 layout_mode = 3
@@ -104,6 +72,7 @@ size_flags_horizontal = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_1vq1b")
 
 [node name="Label" type="Label" parent="PanelContainer/VBoxContainer/NonPlayerUI/PlayerView/Panel" unique_id=1206192331]
+custom_minimum_size = Vector2(1, 1)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -278,7 +247,7 @@ size_flags_vertical = 3
 [node name="InfoUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1914936400]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 3.4
+size_flags_stretch_ratio = 4.5
 
 [node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=341335502]
 layout_mode = 2
@@ -334,45 +303,29 @@ text = "Warning: Big Wave coming in!"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="AudioUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1328165259]
+[node name="OptionsContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=498242563]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="MenuButton" type="MenuButton" parent="PanelContainer/VBoxContainer/PlayerTowersUI/AudioUI" unique_id=2090515398]
+[node name="UIOptions" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer" unique_id=1923382505]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/normal = SubResource("StyleBoxFlat_igmlh")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_sfdiw")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_0pqb6")
-theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_og6x2")
-theme_override_styles/hover = SubResource("StyleBoxFlat_rlrsp")
-theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_u35xs")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qqtg4")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_6i1vs")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_vy087")
-theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_pketd")
-theme_override_styles/focus = SubResource("StyleBoxFlat_kx34g")
-icon = ExtResource("6_8m5hm")
-icon_alignment = 1
 
-[node name="MenuUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=111903139]
+[node name="PauseButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=803093393]
 layout_mode = 2
 size_flags_horizontal = 3
+icon = ExtResource("6_4158m")
 
-[node name="MenuButton" type="MenuButton" parent="PanelContainer/VBoxContainer/PlayerTowersUI/MenuUI" unique_id=1794801025]
+[node name="AudioButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=2076686435]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("7_tny7d")
+
+[node name="FastForward" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer" unique_id=1529172048]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_styles/normal = SubResource("StyleBoxFlat_igmlh")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_sfdiw")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_0pqb6")
-theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_og6x2")
-theme_override_styles/hover = SubResource("StyleBoxFlat_rlrsp")
-theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_u35xs")
-theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_qqtg4")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_6i1vs")
-theme_override_styles/disabled = SubResource("StyleBoxFlat_vy087")
-theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_pketd")
-theme_override_styles/focus = SubResource("StyleBoxFlat_kx34g")
-icon = ExtResource("7_4158m")
-icon_alignment = 1
-expand_icon = true
+
+[node name="FastForwardButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/FastForward" unique_id=1135315778]
+layout_mode = 2
+size_flags_horizontal = 6
+icon = ExtResource("8_ft84e")
