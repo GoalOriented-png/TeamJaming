@@ -1,0 +1,158 @@
+[gd_scene format=3 uid="uid://06c21awquf4x"]
+
+[ext_resource type="FontFile" uid="uid://qixr81diwath" path="res://assets/fonts/alagard.ttf" id="1_dt0yn"]
+[ext_resource type="FontFile" uid="uid://dwj5a0ehgvd31" path="res://assets/fonts/GrapeSoda.ttf" id="2_w8bee"]
+[ext_resource type="FontFile" uid="uid://s77y8li4ddub" path="res://assets/fonts/KiwiSoda.ttf" id="3_o4uva"]
+[ext_resource type="FontFile" uid="uid://b6sg7e0spi27e" path="res://assets/fonts/Minecraft.ttf" id="4_bnrg4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u7yym"]
+bg_color = Color(0.56078434, 0.34509805, 0.101960786, 1)
+border_width_left = 5
+
+[node name="ShopUI" type="VBoxContainer" unique_id=1854052505]
+size_flags_horizontal = 3
+size_flags_vertical = 17
+
+[node name="FreeTowers" type="HBoxContainer" parent="." unique_id=861102061]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="FreeTowers" unique_id=240858933]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="FreeTowers/Panel" unique_id=1664297900]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_dt0yn")
+theme_override_font_sizes/font_size = 36
+text = "These"
+
+[node name="Panel2" type="Panel" parent="FreeTowers" unique_id=1550976225]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label2" type="Label" parent="FreeTowers/Panel2" unique_id=1280917767]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_w8bee")
+theme_override_font_sizes/font_size = 36
+text = "will"
+
+[node name="Lvl1Towers" type="HBoxContainer" parent="." unique_id=1668474578]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="Lvl1Towers" unique_id=1976605414]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label2" type="Label" parent="Lvl1Towers/Panel" unique_id=1464111511]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_o4uva")
+theme_override_font_sizes/font_size = 36
+text = "be"
+
+[node name="Panel2" type="Panel" parent="Lvl1Towers" unique_id=2018529390]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="Lvl1Towers/Panel2" unique_id=93084916]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_bnrg4")
+theme_override_font_sizes/font_size = 36
+text = "the"
+
+[node name="Lvl2Towers" type="HBoxContainer" parent="." unique_id=1980589327]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Panel" type="Panel" parent="Lvl2Towers" unique_id=1758242099]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="Lvl2Towers/Panel" unique_id=678315683]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_bnrg4")
+theme_override_font_sizes/font_size = 36
+text = "item"
+
+[node name="Panel2" type="Panel" parent="Lvl2Towers" unique_id=1036489951]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_u7yym")
+
+[node name="Label" type="Label" parent="Lvl2Towers/Panel2" unique_id=991394217]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_dt0yn")
+theme_override_font_sizes/font_size = 36
+text = "slots"

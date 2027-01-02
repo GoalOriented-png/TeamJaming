@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://b5rgwj2wqokfq"]
+
+[ext_resource type="FontFile" uid="uid://qixr81diwath" path="res://assets/fonts/alagard.ttf" id="1_7qbll"]
+[ext_resource type="FontFile" uid="uid://dwj5a0ehgvd31" path="res://assets/fonts/GrapeSoda.ttf" id="2_dqbtv"]
+[ext_resource type="FontFile" uid="uid://s77y8li4ddub" path="res://assets/fonts/KiwiSoda.ttf" id="3_fp341"]
+[ext_resource type="Texture2D" uid="uid://c8engjgf6wncb" path="res://assets/art/pause_icon.png" id="4_8nwww"]
+[ext_resource type="Texture2D" uid="uid://coe1xwt1v2rvi" path="res://assets/art/sound_icon.png" id="5_sf28d"]
+[ext_resource type="Texture2D" uid="uid://cf8dij0yah4yv" path="res://assets/art/fastforward_icon.png" id="6_lfl7o"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4o2o"]
+bg_color = Color(0.518828, 0.16418853, 0.6, 1)
+
+[node name="PlayerTowersUI" type="HBoxContainer" unique_id=627857633]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+
+[node name="InfoUI" type="VBoxContainer" parent="." unique_id=1333354983]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 4.5
+
+[node name="Panel" type="Panel" parent="InfoUI" unique_id=887621849]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="InfoUI/Panel" unique_id=1956616962]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_7qbll")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Wave 3/15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel2" type="Panel" parent="InfoUI" unique_id=649191846]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="InfoUI/Panel2" unique_id=1257393279]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_dqbtv")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Level 6"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel3" type="Panel" parent="InfoUI" unique_id=284627528]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="InfoUI/Panel3" unique_id=704219191]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_fp341")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
+text = "Warning: Big Wave coming in!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="OptionsContainer" type="VBoxContainer" parent="." unique_id=337938994]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="UIOptions" type="HBoxContainer" parent="OptionsContainer" unique_id=955747578]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PauseButton" type="Button" parent="OptionsContainer/UIOptions" unique_id=1452072344]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("4_8nwww")
+icon_alignment = 1
+expand_icon = true
+
+[node name="AudioButton" type="Button" parent="OptionsContainer/UIOptions" unique_id=900353395]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("5_sf28d")
+icon_alignment = 1
+expand_icon = true
+
+[node name="FastForward" type="HBoxContainer" parent="OptionsContainer" unique_id=1164030333]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="FastForwardButton" type="Button" parent="OptionsContainer/FastForward" unique_id=1360808973]
+layout_mode = 2
+size_flags_horizontal = 3
+icon = ExtResource("6_lfl7o")
+icon_alignment = 1
+expand_icon = true
