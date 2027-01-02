@@ -33,7 +33,7 @@ bg_color = Color(0.56078434, 0.34509805, 0.101960786, 1)
 border_width_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4o2o"]
-bg_color = Color(0.19562331, 0.6, 0.22670071, 1)
+bg_color = Color(0.518828, 0.16418853, 0.6, 1)
 
 [node name="MainUI" type="Control" unique_id=237580475]
 layout_mode = 3
