@@ -312,20 +312,31 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="PauseButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=803093393]
+custom_minimum_size = Vector2(120, 120)
 layout_mode = 2
-size_flags_horizontal = 3
+size_flags_horizontal = 6
+size_flags_vertical = 4
 icon = ExtResource("6_4158m")
+icon_alignment = 1
+expand_icon = true
 
 [node name="AudioButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=2076686435]
+custom_minimum_size = Vector2(120, 120)
 layout_mode = 2
-size_flags_horizontal = 3
+size_flags_horizontal = 6
+size_flags_vertical = 4
 icon = ExtResource("7_tny7d")
+expand_icon = true
 
 [node name="FastForward" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer" unique_id=1529172048]
 layout_mode = 2
 size_flags_vertical = 3
 
 [node name="FastForwardButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/FastForward" unique_id=1135315778]
+custom_minimum_size = Vector2(250, 120)
 layout_mode = 2
 size_flags_horizontal = 6
+size_flags_vertical = 4
 icon = ExtResource("8_ft84e")
+icon_alignment = 1
+expand_icon = true

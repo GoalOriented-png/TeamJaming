@@ -1,5 +1,176 @@
 [gd_scene format=3 uid="uid://bbuvn7450h7y6"]
 
+[ext_resource type="Texture2D" uid="uid://cqsupu0jwj5gi" path="res://assets/Sprites/OPERATION.png" id="1_2hj0h"]
+[ext_resource type="Texture2D" uid="uid://dn73udy636u6v" path="res://assets/art/Continue_icon.png" id="1_nktsx"]
+[ext_resource type="Texture2D" uid="uid://hgdux1txk15" path="res://assets/Sprites/CH_V1.png" id="1_uh8m8"]
+[ext_resource type="Texture2D" uid="uid://ce54kcnk2ydhj" path="res://assets/art/Quit_Icon.png" id="2_2hj0h"]
+[ext_resource type="Texture2D" uid="uid://3cj8yr4mmfwb" path="res://assets/Sprites/CH_V2.png" id="2_much3"]
+[ext_resource type="Script" uid="uid://bwsk33jhtm2xy" path="res://assets/UI/call_animation.gd" id="3_ms2rl"]
+[ext_resource type="Texture2D" uid="uid://cn21tihvjlufx" path="res://assets/Sprites/SAVE.png" id="6_much3"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2hj0h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uh8m8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_much3")
+}],
+"loop": 1,
+"name": &"christmas lights",
+"speed": 5.0
+}]
+
+[sub_resource type="Animation" id="Animation_ms2rl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../../../Operation:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../../../Operation:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(965, 354)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../../Save:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("AnimatedSprite2D:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AnimatedSprite2D:animation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="Animation" id="Animation_5f428"]
+resource_name = "operation coming in"
+length = 2.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../../../Operation:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(959, -235), Vector2(965, 200)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../../../Operation:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.033333335, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(10, 10), Vector2(4, 4)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../../Save:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.033333335, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("AnimatedSprite2D:animation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.1333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"default", &"default"]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AnimatedSprite2D:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/5/type = "method"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("AnimatedSprite2D")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(1.2),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [&"christmas lights", 1.0, false],
+"method": &"play"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_e763b"]
+_data = {
+&"RESET": SubResource("Animation_ms2rl"),
+&"operation coming in": SubResource("Animation_5f428")
+}
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h4bl0"]
+
 [node name="StartScreenUI" type="Control" unique_id=1462846411]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +178,81 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=598848040]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1798459673]
+layout_mode = 2
+
+[node name="Title" type="PanelContainer" parent="PanelContainer/VBoxContainer" unique_id=946008801]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.78
+
+[node name="Node2D" type="Node2D" parent="PanelContainer/VBoxContainer/Title" unique_id=460346313]
+position = Vector2(960, 350)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="PanelContainer/VBoxContainer/Title/Node2D" unique_id=1283229624]
+position = Vector2(279.99997, 153.99998)
+scale = Vector2(3, 2.85)
+sprite_frames = SubResource("SpriteFrames_2hj0h")
+script = ExtResource("3_ms2rl")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="PanelContainer/VBoxContainer/Title/Node2D" unique_id=880295758]
+libraries/ = SubResource("AnimationLibrary_e763b")
+autoplay = &"operation coming in"
+speed_scale = 1.2
+
+[node name="C&Q_Buttons" type="HBoxContainer" parent="PanelContainer/VBoxContainer" unique_id=350296185]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Separator1" type="VSeparator" parent="PanelContainer/VBoxContainer/C&Q_Buttons" unique_id=1839162613]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h4bl0")
+
+[node name="Continue" type="Button" parent="PanelContainer/VBoxContainer/C&Q_Buttons" unique_id=655770672]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 4
+icon = ExtResource("1_nktsx")
+
+[node name="Separator2" type="VSeparator" parent="PanelContainer/VBoxContainer/C&Q_Buttons" unique_id=2091294302]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h4bl0")
+
+[node name="Quit" type="Button" parent="PanelContainer/VBoxContainer/C&Q_Buttons" unique_id=2033678949]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+icon = ExtResource("2_2hj0h")
+icon_alignment = 1
+
+[node name="Separator3" type="VSeparator" parent="PanelContainer/VBoxContainer/C&Q_Buttons" unique_id=2061894204]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.55
+theme_override_styles/separator = SubResource("StyleBoxEmpty_h4bl0")
+
+[node name="Operation" type="Sprite2D" parent="." unique_id=1200658779]
+position = Vector2(965, 354)
+texture = ExtResource("1_2hj0h")
+
+[node name="Save" type="Sprite2D" parent="." unique_id=1705549732]
+position = Vector2(493, 498)
+scale = Vector2(3, 3)
+texture = ExtResource("6_much3")
