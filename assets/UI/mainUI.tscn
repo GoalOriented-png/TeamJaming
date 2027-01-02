@@ -244,75 +244,67 @@ text = "slots"
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="InfoUI" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1914936400]
+[node name="Player Info" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=1626972151]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 4.5
+size_flags_stretch_ratio = 2.0
 
-[node name="Panel" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=341335502]
+[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Player Info" unique_id=370761209]
 layout_mode = 2
 size_flags_vertical = 3
-
-[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel" unique_id=716954667]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("2_7xls4")
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("1_sitk4")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
-text = "Wave 3/15"
+text = "Health"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Panel2" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=764047054]
+[node name="Label2" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Player Info" unique_id=1231987988]
 layout_mode = 2
 size_flags_vertical = 3
-
-[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel2" unique_id=648060088]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_8m5hm")
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("1_sitk4")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
-text = "Level 6"
+text = "Currency"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Panel3" type="Panel" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI" unique_id=1359470698]
+[node name="Label3" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Player Info" unique_id=610712995]
 layout_mode = 2
 size_flags_vertical = 3
-
-[node name="Label" type="Label" parent="PanelContainer/VBoxContainer/PlayerTowersUI/InfoUI/Panel3" unique_id=1284179477]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("4_4158m")
-theme_override_font_sizes/font_size = 33
+theme_override_fonts/font = ExtResource("1_sitk4")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_w4o2o")
-text = "Warning: Big Wave coming in!"
+text = "Waves: 1/3"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Tower Info" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=717299496]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 4.0
+
+[node name="TowerSprite" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Tower Info" unique_id=156140900]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Tower Info" unique_id=1263426284]
+layout_mode = 2
+
+[node name="PanelContainer2" type="PanelContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/Tower Info" unique_id=1163017385]
+layout_mode = 2
 
 [node name="OptionsContainer" type="VBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI" unique_id=498242563]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.4
 
 [node name="UIOptions" type="HBoxContainer" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer" unique_id=1923382505]
 layout_mode = 2
 size_flags_vertical = 3
 
 [node name="PauseButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=803093393]
-custom_minimum_size = Vector2(120, 120)
+custom_minimum_size = Vector2(180, 150)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
@@ -321,7 +313,7 @@ icon_alignment = 1
 expand_icon = true
 
 [node name="AudioButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/UIOptions" unique_id=2076686435]
-custom_minimum_size = Vector2(120, 120)
+custom_minimum_size = Vector2(180, 150)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
@@ -333,7 +325,7 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="FastForwardButton" type="Button" parent="PanelContainer/VBoxContainer/PlayerTowersUI/OptionsContainer/FastForward" unique_id=1135315778]
-custom_minimum_size = Vector2(250, 120)
+custom_minimum_size = Vector2(370, 120)
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
