@@ -10,7 +10,10 @@ var max_health: int # Affected by wave modifier
 var normal_move_speed: float # Affected by wave modifier
 var current_move_speed: float # Affected by game effects (like slows)
 
-func _init(health_mod: float, speed_mod: float) -> void:
+var path: Path2D
+
+func setup(p_path: Path2D, health_mod: float = 1, speed_mod: float = 1) -> void:
+	path = p_path
 	max_health = ceil(base_max_health * health_mod)
 	normal_move_speed = base_move_speed * speed_mod
 	current_health = max_health
